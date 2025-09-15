@@ -1,8 +1,6 @@
 <p align="center">
 Python Backend Developer | Django | PostgreSQL | Docker  
-</p> <img src="https://capsule-render.vercel.app/api?type=waving&color=2e7d32&height=150&section=header&text=Привет %20всем.&fontColor=ffffff&animation=fadeIn&fontSize=32&fontAlign=47&fontAlignY=18&desc=Welcome!&descAlign=50&descSize=16&descAlignY=40" />
 
-<p align="center">
 
 ### Tech Stack / Технологии
 
